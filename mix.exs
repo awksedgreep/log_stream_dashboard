@@ -38,7 +38,7 @@ defmodule LogStreamDashboard.MixProject do
 
   defp package do
     [
-      maintainers: ["Matt Cotner"],
+      maintainers: ["Mark Cotner"],
       licenses: ["MIT"],
       links: %{"GitHub" => @source_url},
       files: ~w(lib .formatter.exs mix.exs README.md LICENSE)
